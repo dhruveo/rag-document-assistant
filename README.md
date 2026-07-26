@@ -20,6 +20,18 @@ This project implements a Retrieval-Augmented Generation (RAG) system using Pyth
 - scikit-learn
 - PyPDF
 
+## 📸 Screenshots
+
+### Home Page
+![Home Page](screenshots/home_page.png)
+
+### Document Processing
+![Processing](screenshots/input_processing_page.png)
+
+### Generated Answer
+![Output](screenshots/output_page.png)
+
+
 ## Project Structure
 
 rag_assignment/
