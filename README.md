@@ -31,6 +31,11 @@ This project implements a Retrieval-Augmented Generation (RAG) system using Pyth
 ### Generated Answer
 ![Output](screenshots/output_page.png)
 
+## Demo Video
+
+Watch the RAG Document Assistant in action:
+
+https://github.com/user-attachments/assets/a6b1f65d-608f-4e65-9bf8-83868ea211cc
 
 ## Project Structure
 
