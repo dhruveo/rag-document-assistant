@@ -1,0 +1,13 @@
+﻿Artificial Intelligence (AI) enables machines to perform tasks that normally require human intelligence.
+
+
+Machine Learning is a subset of Artificial Intelligence that learns patterns from data.
+
+
+Retrieval-Augmented Generation (RAG) combines retrieval systems with language models to produce more accurate responses.
+
+
+Sentence Transformers convert text into numerical vectors called embeddings.
+
+
+Cosine similarity helps compare how similar two embeddings are.
